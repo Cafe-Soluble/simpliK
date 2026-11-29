@@ -1,0 +1,7 @@
+mss>=10,<11
+opencv-python>=4.9,<6
+numpy>=1.26
+pywin32>=306
+rapidocr-onnxruntime>=1.4,<2
+Pillow>=10
+pystray>=0.19,<0.20
